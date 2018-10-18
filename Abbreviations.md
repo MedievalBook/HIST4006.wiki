@@ -1,4 +1,4 @@
-# Dealing with Initials
+# Dealing with Abbreviations
 
 We are living, breathing dictionaries of abbreviations. On this page I want you to record the abbreviations you use most often in your day-to-day life. And then, in class, we will think about how to understand and classify them. 
 
