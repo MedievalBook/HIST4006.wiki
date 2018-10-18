@@ -14,4 +14,4 @@ e.g. MEMS = Medieval and Early Modern Studies
 
 I tend not to use contractions even in informal discourse and I feel weird using emojiis or emotional stage directions like LOL.
 
-Add your abbreviations below:
+**Add your abbreviations below:**
