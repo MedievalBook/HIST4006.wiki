@@ -18,13 +18,22 @@ I tend not to use contractions even in informal discourse and I feel weird using
 
 Elliott: 
 
-IMO: in my opinion
-MLM: men-loving men
-WLW: women-loving women
-DFAB/DMAB: designated female at birth/designated male at birth
-AAVE: African American Vernacular English
-BIPOC: Black/Indigenous People of Colour
-RT: Retweet
-CLCV: CLassical CiVilization 
-CP: Critique Partner
-HEA/HFN: Happily Ever After/Happy For Now (in reference to novels)
+IMO: in my opinion  
+
+MLM: men-loving men  
+
+WLW: women-loving women  
+
+DFAB/DMAB: designated female at birth/designated male at birth  
+
+AAVE: African American Vernacular English  
+
+BIPOC: Black/Indigenous People of Colour  
+
+RT: Retweet  
+
+CLCV: CLassical CiVilization  
+
+CP: Critique Partner  
+
+HEA/HFN: Happily Ever After/Happy For Now (in reference to novels)  
