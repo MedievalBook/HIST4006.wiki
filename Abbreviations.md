@@ -37,3 +37,29 @@ CLCV: CLassical CiVilization
 CP: Critique Partner  
 
 HEA/HFN: Happily Ever After/Happy For Now (in reference to novels)  
+
+Matt O:
+
+I mainly use abbreviations, sometimes iconographic abbreviations, within my discipline as a blacksmith especially when writing technical Step by Step instructions for other Smiths informing what techniques or tools to use for Ex. (^-^)
+Iconographic abbreviations:
+
+^ (an arrow facing upwards indicates that the metal needs to be "Upset")
+L ( usually means to hold your piece perpendicular to the anvil face or if FW ,Forge Welding, holding the first piece perpendicular to the second. 
+♦ (indicates the desired shape)
+♠ (I use the spade symbol to abbreviate the Classic Leaf pattern since they look so similar)
+
+There are also tool abbreviations:
+
+1h (one handed tool- most tools are one handed unless working in a large bedforge with an apprentice)
+2h ( two-handed- these would be your sledgehammers and crucible tongs)
+Eng. ( An English style Hammer)
+Fre. ( A French  style Hammer)
+BP ( Ball Peen hammer)
+So if I was using a English style ball peen hammer it would look like Eng. BP
+ and 
+BTU (British Thermal Units: indicates the amount of heat coal can generate, the higher the BTU the better "The Heat"
+
+
+
+
+
