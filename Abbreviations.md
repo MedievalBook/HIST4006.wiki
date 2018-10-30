@@ -109,6 +109,7 @@ I typically only use abbreviations when I'm texting, or occasionally in my notes
 - jw (just wondering)
 - wth (what the heck)
 - omg (oh my god)
+
 Notes:
 - ppl (people)
 - w/ (with)  
