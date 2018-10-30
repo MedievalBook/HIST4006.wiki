@@ -100,3 +100,17 @@ pls (please)
 
 btw (by the way)
 
+**Lynsay**: 
+
+I typically only use abbreviations when I'm texting, or occasionally in my notes. With texting I usually use:
+- tbh (to be honest)
+- btw (by the way)
+- lol (laugh out loud)
+- jw (just wondering)
+- wth (what the heck)
+- omg (oh my god)
+Notes:
+- ppl (people)
+- w/ (with)  
+- I will also shorten words like technically and put "tech." instead and hope that I remember what word I was trying to get at
+
