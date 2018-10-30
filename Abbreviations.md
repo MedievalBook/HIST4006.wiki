@@ -68,7 +68,35 @@ So if I was using a English style ball peen hammer it would look like Eng. BP
 
 BTU (British Thermal Units: indicates the amount of heat coal can generate, the higher the BTU the better "The Heat"
 
+Veronica:
+I typically use abbreviations in text and online messages with friends and family. Also, in my class notes I will use certain abbreviations to write quicker.
 
+These often appear in my class notes/notes I take while doing my readings:
+N. S. E. W. (North, South, East, West)
 
+w/ (with)
 
+B.F. (Before)
+
+B/T (between)
+
+B.C. (Because)
+
+/ (or) 
+
+These often appear in text/online messages:
+
+hbu (how 'bout you)
+
+rn (right now)
+
+tn (tonight)
+
+tmr (tomorrow)
+
+smh (shake my head)
+
+pls (please)
+
+btw (by the way)
 
