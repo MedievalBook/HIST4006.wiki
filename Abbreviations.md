@@ -115,3 +115,24 @@ Notes:
 - w/ (with)  
 - I will also shorten words like technically and put "tech." instead and hope that I remember what word I was trying to get at
 
+
+**Emily**
+The most common time I use abbreviations is also when texting. 
+Here are some I use:
+- u (you)
+- ur (your or you're)
+- w or w/ (with)
+- w/e (whatever)
+- rn (right now)
+- j (just)
+- v (very or versus)
+
+I took a look at some of my notes from one of my classes and noticed I used these shortcuts:
+- cen. (century)
+- bce (before current era)
+- O (odysseus)
+- Hipp txt (hippocratic texts)
+- desc. (describe)
+- info (information)
+- pos (positive)
+- neg (negative)
