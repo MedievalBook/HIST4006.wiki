@@ -116,7 +116,7 @@ Notes:
 - I will also shorten words like technically and put "tech." instead and hope that I remember what word I was trying to get at
 
 
-**Emily**
+**Emily**:
 The most common time I use abbreviations is also when texting. 
 Here are some I use:
 - u (you)
