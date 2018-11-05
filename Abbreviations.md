@@ -136,3 +136,48 @@ I took a look at some of my notes from one of my classes and noticed I used thes
 - info (information)
 - pos (positive)
 - neg (negative)
+
+**Liv**
+i love abbreviations! I avoid writing (and saying) full words wherever possible, but mostly in my casual text and social media convos and in my class notes, since I take notes by hand like a pleb. Here are my most commonly used:
+
+Text/Online
+u/ur/urs, or sometimes yr/yrs, but those can also be used to mean year/years so it just depends
+lol, lmao (number of Os is meaningful)
+bc (because)
+wtf,wth (what the f*ck, what the hell)
+jfc (jesus f*cking christ)
+smh (shake/shaking my head)
+omg (oh my god)
+tbh (to be honest)
+btw (by the way)
+pls (please)
+v (very)
+w or w/ (with)
+imo (in my opinion)
+omw (on my way)
+nvm (nevermind)
+ppl (people), also POC, WOC, BIPOC (person of colour, woman of colour, black or indigenous person of colour)
+rn, tn, tm (right now, tonight, tomorrow)
+lib (library)
+sis (sister)
+tldr (too long didnt read)
+thru
+gotta/gonna
+
+Notes
+w/ (with)
+the triangle dots that mean therefore
+C (for century and it replaces the st or th that would go with the number, so 8C is "8th century)
+esp. (especially)
+est. (established)
+Xtian or Xtianity (Christian/ Christianity), I also sometimes use a cross to reference Christianity or specifically Christ
+btwn (between)
+Med. (medieval), can also be mediterranean 
+MA (middle ages)
+Ant. (antiquity)
+EM (Early Modern)
+N/E/S/W (North/east/south/west)
+
+
+
+
