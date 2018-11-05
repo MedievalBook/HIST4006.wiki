@@ -212,5 +212,21 @@ EM (Early Modern)
 N/E/S/W (North/east/south/west)
 
 
+Paige Bryenton 
 
+Most of my abbreviations are used when texting. I find I use more acronyms than abbreviations in my day to day life. 
+
+Some abbreviations I do use are:
+Omg (oh my god) 
+Rn (right now)
+Plz (please)
+Xmas (Christmas)
+Med. (medieval)
+Tl;dr (too long didn’t read)
+Lol (laughing out loud)
+Dafaq (what the f*ck)
+K (okay)
+
+
+I find some abbreviations have turned into symbols rather than what the actual words mean. Like with “lol” it means laughing out loud but I’m rarely laughing when I type it out. I’m usually just expressing my amusement even if physical me is stone faced or only smiling. 
 
