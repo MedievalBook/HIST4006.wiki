@@ -16,7 +16,7 @@ I tend not to use contractions even in informal discourse and I feel weird using
 
 **Add your abbreviations below:**
 
-Elliott: 
+**Elliott**: 
 
 IMO: in my opinion  
 
@@ -68,7 +68,7 @@ So if I was using a English style ball peen hammer it would look like Eng. BP
 
 BTU (British Thermal Units: indicates the amount of heat coal can generate, the higher the BTU the better "The Heat"
 
-Veronica:
+**Veronica**:
 I typically use abbreviations in text and online messages with friends and family. Also, in my class notes I will use certain abbreviations to write quicker.
 
 These often appear in my class notes/notes I take while doing my readings:
@@ -184,7 +184,7 @@ thru
 
 gotta/gonna
 
-Notes
+_Notes_
 
 w/ w/out (with, without)
 
@@ -212,7 +212,7 @@ EM (Early Modern)
 N/E/S/W (North/east/south/west)
 
 
-Paige Bryenton 
+**Paige Bryenton** 
 
 Most of my abbreviations are used when texting. I find I use more acronyms than abbreviations in my day to day life. 
 
@@ -220,7 +220,7 @@ Some abbreviations I do use are:
 Omg (oh my god) 
 Rn (right now)
 Plz (please)
-Xmas (Christmas)
+Xmas (Christmas) [Comment by Marc - this is a medieval abbreviation using the Greek chi (which looks like an X) 
 Med. (medieval)
 Tl;dr (too long didn’t read)
 Lol (laughing out loud)
