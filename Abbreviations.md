@@ -230,3 +230,26 @@ K (okay)
 
 I find some abbreviations have turned into symbols rather than what the actual words mean. Like with “lol” it means laughing out loud but I’m rarely laughing when I type it out. I’m usually just expressing my amusement even if physical me is stone faced or only smiling. 
 
+**Ian Kerr**
+
+I don't often use abbreviations in text messaging as I often find although it is faster it comes off as silly and unprofessional (just my opinion sorry) but I do play allot of video games in which sending abbreviations and gamer slang terms is a lot faster and more efficient in helping communicate quickly with your team.
+
+For example:
+
+AfK: Away from keyboard "im going AfK for a minute"
+
+brb: Also used in text messaging, Be right back "afk brb"
+
+KK: Abbreviated "ok" except added an extra k for complete redundancy. Can mean "ok" or "acknowledged" or even "on it" in video game context as it is used to respond quickly when someone on your team gives you an order.
+
+buff: when something in a game is made stronger. I believe it relates back to the concept[t of "buffness" or strength used in video game context
+
+nerf: When something in game is made weaker. I believe the term originated as a reference to nerf guns, in how they shoot air soft bullets considerably weaker than a real gun, so people joke when something is "nerfed" in game it isn't nearly as strong as it once was.
+
+Lol: The popular online multiplayer game "League of legends" or "laugh out loud" as it is commonly used in text messages
+
+Wow: World Of Warcraft, or simply the word wow.
+
+K/D: Your kill to death ratio in a video game, considered a mark of honor if its really good.
+
+I find it interesting how each community has its own set of abbreviations and slang that other members of the community immediately recognize and connect with, and to bridge it back to the course I imagine medieval monks may have had a similar system of slang and abbreviations that one another would immediately recognize and use in their work.
